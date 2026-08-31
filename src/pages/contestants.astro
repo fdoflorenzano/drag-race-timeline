@@ -116,6 +116,9 @@ const currentPct = last.contestants
 // recordPoints is chronological, so the last record is the all-time peak.
 const peakRecord = recordPoints[recordPoints.length - 1];
 
+// Reference line for the latest returning share. Relative mode only.
+const currentPctY = yRel(currentPct);
+
 // Pixel positions (in inner-chart coordinates) for the client-side tooltip.
 const tooltipData = {
   margin,
@@ -288,6 +291,14 @@ const tooltipData = {
                 </circle>
               ))
             }
+          </g>
+
+          <g class="refLine" aria-hidden="true">
+            <line
+              x1="0"
+              x2={innerWidth}
+              y1={currentPctY}
+              y2={currentPctY}></line>
           </g>
 
           <g class="focus">
@@ -670,6 +681,29 @@ const tooltipData = {
     .axis {
       transition: none;
     }
+  }
+
+  /* The reference line marks a percentage, so it only applies to % mode. */
+  .refLine {
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+  }
+
+  .chart.relative .refLine {
+    opacity: 1;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .refLine {
+      transition: none;
+    }
+  }
+
+  .refLine line {
+    stroke: var(--color-current-streak);
+    stroke-width: 1;
+    stroke-dasharray: 4 4;
   }
 
   .overlay {
