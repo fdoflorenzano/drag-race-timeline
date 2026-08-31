@@ -351,6 +351,33 @@
           "date": "Nov 27, 2025"
         }
       ]
+    },
+    {
+      "season": "Season 8",
+      "shortSeason": "S8",
+      "shortTitle": "UK 8",
+      "year": 2026,
+      "contestants": 12,
+      "newContestants": 12,
+      "unfinished": true,
+      "episodes": [
+        {
+          "title": "Episode #8.1",
+          "date": "Sep 3, 2026"
+        },
+        {
+          "title": "Episode #8.2",
+          "date": "Sep 10, 2026"
+        },
+        {
+          "title": "Episode #8.3",
+          "date": "Sep 17, 2026"
+        },
+        {
+          "title": "Episode #8.4",
+          "date": "Sep 24, 2026"
+        }
+      ]
     }
   ]
 }

@@ -151,6 +151,21 @@
           "date": "Oct 9, 2024"
         }
       ]
+    },
+    {
+      "season": "Season 4",
+      "shortSeason": "S4",
+      "shortTitle": "Ph 4",
+      "year": 2026,
+      "contestants": 12,
+      "newContestants": 12,
+      "unfinished": true,
+      "episodes": [
+        {
+          "title": "Episode #4.1",
+          "date": "Sep 25, 2026"
+        }
+      ]
     }
   ]
 }

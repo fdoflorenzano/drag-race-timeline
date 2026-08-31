@@ -972,52 +972,52 @@
   {
     "month": "2025-03",
     "cumulativeContestants": 663,
-    "cumulativeReturnedContestants": 138
+    "cumulativeReturnedContestants": 129
   },
   {
     "month": "2025-04",
     "cumulativeContestants": 663,
-    "cumulativeReturnedContestants": 138
+    "cumulativeReturnedContestants": 129
   },
   {
     "month": "2025-05",
     "cumulativeContestants": 663,
-    "cumulativeReturnedContestants": 152
+    "cumulativeReturnedContestants": 143
   },
   {
     "month": "2025-06",
     "cumulativeContestants": 663,
-    "cumulativeReturnedContestants": 152
+    "cumulativeReturnedContestants": 143
   },
   {
     "month": "2025-07",
     "cumulativeContestants": 673,
-    "cumulativeReturnedContestants": 161
+    "cumulativeReturnedContestants": 152
   },
   {
     "month": "2025-08",
     "cumulativeContestants": 673,
-    "cumulativeReturnedContestants": 173
+    "cumulativeReturnedContestants": 164
   },
   {
     "month": "2025-09",
     "cumulativeContestants": 697,
-    "cumulativeReturnedContestants": 173
+    "cumulativeReturnedContestants": 164
   },
   {
     "month": "2025-10",
     "cumulativeContestants": 697,
-    "cumulativeReturnedContestants": 173
+    "cumulativeReturnedContestants": 164
   },
   {
     "month": "2025-11",
     "cumulativeContestants": 709,
-    "cumulativeReturnedContestants": 173
+    "cumulativeReturnedContestants": 164
   },
   {
     "month": "2025-12",
     "cumulativeContestants": 709,
-    "cumulativeReturnedContestants": 173
+    "cumulativeReturnedContestants": 164
   },
   {
     "month": "2026-01",
@@ -1052,6 +1052,16 @@
   {
     "month": "2026-07",
     "cumulativeContestants": 733,
+    "cumulativeReturnedContestants": 213
+  },
+  {
+    "month": "2026-08",
+    "cumulativeContestants": 733,
+    "cumulativeReturnedContestants": 213
+  },
+  {
+    "month": "2026-09",
+    "cumulativeContestants": 757,
     "cumulativeReturnedContestants": 213
   }
 ]

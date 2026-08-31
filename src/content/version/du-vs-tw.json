@@ -9,23 +9,38 @@
       "year": 2026,
       "contestants": 11,
       "newContestants": 0,
-      "unfinished": true,
       "episodes": [
         {
-          "title": "Episode #1.1",
+          "title": "Look Who's Back in the House!",
           "date": "Jul 24, 2026"
         },
         {
-          "title": "Episode #1.2",
+          "title": "Better The Diva You Know",
           "date": "Jul 31, 2026"
         },
         {
-          "title": "Episode #1.3",
+          "title": "Whose Wig Is It Anyway?",
           "date": "Aug 7, 2026"
         },
         {
-          "title": "Episode #1.4",
+          "title": "Franken-Drag",
           "date": "Aug 14, 2026"
+        },
+        {
+          "title": "Rappin' Roast",
+          "date": "Aug 21, 2026"
+        },
+        {
+          "title": "House of Whores - A Trilogy of Terror",
+          "date": "Aug 28, 2026"
+        },
+        {
+          "title": "Episode #1.7",
+          "date": "Sep 4, 2026"
+        },
+        {
+          "title": "Episode #1.8",
+          "date": "Sep 11, 2026"
         }
       ]
     }
