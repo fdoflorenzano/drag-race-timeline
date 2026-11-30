@@ -359,23 +359,46 @@
       "year": 2026,
       "contestants": 12,
       "newContestants": 12,
-      "unfinished": true,
       "episodes": [
         {
-          "title": "Episode #8.1",
+          "title": "Keep Calm and Drag On",
           "date": "Sep 3, 2026"
         },
         {
-          "title": "Episode #8.2",
+          "title": "Goodies and Baddies",
           "date": "Sep 10, 2026"
         },
         {
-          "title": "Episode #8.3",
+          "title": "Snatch Me If You Can",
           "date": "Sep 17, 2026"
         },
         {
-          "title": "Episode #8.4",
+          "title": "Croydon – The Rusical",
           "date": "Sep 24, 2026"
+        },
+        {
+          "title": "The Piggy Pageant",
+          "date": "Oct 1, 2026"
+        },
+        {
+          "title": "Holiday Hits",
+          "date": "Oct 8, 2026"
+        },
+        {
+          "title": "Ghost Hunties",
+          "date": "Oct 15, 2026"
+        },
+        {
+          "title": "Relative Beauties",
+          "date": "Oct 22, 2026"
+        },
+        {
+          "title": "The Last Laugh",
+          "date": "Oct 29, 2026"
+        },
+        {
+          "title": "Rule Britannia",
+          "date": "Nov 5, 2026"
         }
       ]
     }

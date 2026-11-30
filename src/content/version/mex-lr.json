@@ -9,7 +9,6 @@
       "year": 2026,
       "contestants": 11,
       "newContestants": 0,
-      "unfinished": true,
       "episodes": [
         {
           "title": "United By a Language, Separated By a Crown",
@@ -32,20 +31,24 @@
           "date": "Aug 27, 2026"
         },
         {
-          "title": "Episode #1.6",
+          "title": "Tiradera de Chavas",
           "date": "Sep 3, 2026"
         },
         {
-          "title": "Episode #1.7",
+          "title": "Is the Recording Finished?",
           "date": "Sep 10, 2026"
         },
         {
-          "title": "Episode #1.8",
+          "title": "And May the Best Drag Queen Make You Laugh",
           "date": "Sep 17, 2026"
         },
         {
-          "title": "Episode #1.9",
+          "title": "All Will Be Mothers",
           "date": "Sep 24, 2026"
+        },
+        {
+          "title": "The Best Latina Royale",
+          "date": "Oct 1, 2026"
         }
       ]
     }

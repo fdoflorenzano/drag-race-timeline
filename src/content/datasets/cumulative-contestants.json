@@ -1061,7 +1061,17 @@
   },
   {
     "month": "2026-09",
-    "cumulativeContestants": 757,
+    "cumulativeContestants": 769,
     "cumulativeReturnedContestants": 213
+  },
+  {
+    "month": "2026-10",
+    "cumulativeContestants": 769,
+    "cumulativeReturnedContestants": 213
+  },
+  {
+    "month": "2026-11",
+    "cumulativeContestants": 780,
+    "cumulativeReturnedContestants": 214
   }
 ]

@@ -167,6 +167,9 @@ const streakRadius = (s: SectionStreak) => {
        the scrollbar stays accurate. */
     content-visibility: auto;
     contain-intrinsic-block-size: calc(var(--row-count) * var(--col-width));
+    /* content-visibility clips paint to the padding box. Keep room on the right
+       for the general-streak labels, which sit outside the last column. */
+    padding-right: 1rem;
   }
 
   .legend {

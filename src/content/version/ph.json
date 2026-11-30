@@ -159,11 +159,46 @@
       "year": 2026,
       "contestants": 12,
       "newContestants": 12,
-      "unfinished": true,
       "episodes": [
         {
-          "title": "Episode #4.1",
+          "title": "Show Me Your T.I.T.E. (Totally Impressive Talent Extravaganza)",
           "date": "Sep 25, 2026"
+        },
+        {
+          "title": "Can I Get An Eme?",
+          "date": "Oct 2, 2026"
+        },
+        {
+          "title": "Beks 2 Skul Ball",
+          "date": "Oct 9, 2026"
+        },
+        {
+          "title": "The Gayest Shokla: The Rusical",
+          "date": "Oct 16, 2026"
+        },
+        {
+          "title": "Snatch Game KNB?",
+          "date": "Oct 23, 2026"
+        },
+        {
+          "title": "Beking News",
+          "date": "Oct 30, 2026"
+        },
+        {
+          "title": "The Runners-Up Roast",
+          "date": "Nov 6, 2026"
+        },
+        {
+          "title": "Drag Dynasty",
+          "date": "Nov 13, 2026"
+        },
+        {
+          "title": "Forda Crown",
+          "date": "Nov 20, 2026"
+        },
+        {
+          "title": "The Final Smackdown",
+          "date": "Nov 27, 2026"
         }
       ]
     }

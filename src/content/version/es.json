@@ -284,6 +284,57 @@
           "date": "Dec 7, 2025"
         }
       ]
+    },
+    {
+      "season": "Season 6",
+      "shortSeason": "S6",
+      "shortTitle": "Es 6",
+      "year": 2026,
+      "contestants": 12,
+      "newContestants": 12,
+      "unfinished": true,
+      "episodes": [
+        {
+          "title": "Heads and Tails",
+          "date": "Sep 27, 2026"
+        },
+        {
+          "title": "Home-Outfit Battle",
+          "date": "Oct 4, 2026"
+        },
+        {
+          "title": "On-Duty Parapharmacy",
+          "date": "Oct 11, 2026"
+        },
+        {
+          "title": "Ñ-Pop",
+          "date": "Oct 18, 2026"
+        },
+        {
+          "title": "Snatch and Deliver",
+          "date": "Oct 25, 2026"
+        },
+        {
+          "title": "The Golden Brick, Tribute To Federico Chueca",
+          "date": "Nov 1, 2026"
+        },
+        {
+          "title": "Drag New Year's Eve",
+          "date": "Nov 8, 2026"
+        },
+        {
+          "title": "Old Sister",
+          "date": "Nov 15, 2026"
+        },
+        {
+          "title": "I Am Not A Bitch, But Woof",
+          "date": "Nov 22, 2026"
+        },
+        {
+          "title": "The Reunion - España Season 6",
+          "date": "Nov 29, 2026"
+        }
+      ]
     }
   ]
 }

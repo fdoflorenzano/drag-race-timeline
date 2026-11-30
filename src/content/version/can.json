@@ -289,6 +289,25 @@
           "date": "Jan 15, 2026"
         }
       ]
+    },
+    {
+      "season": "Season 7",
+      "shortSeason": "S7",
+      "shortTitle": "Can 7",
+      "year": 2026,
+      "contestants": 12,
+      "newContestants": 11,
+      "unfinished": true,
+      "episodes": [
+        {
+          "title": "Not Safe for Werk",
+          "date": "Nov 19, 2026"
+        },
+        {
+          "title": "Sketch in a Hat",
+          "date": "Nov 26, 2026"
+        }
+      ]
     }
   ]
 }
