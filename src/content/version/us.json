@@ -1205,6 +1205,33 @@
           "date": "Apr 17, 2026"
         }
       ]
+    },
+    {
+      "season": "Season 19",
+      "shortSeason": "S19",
+      "shortTitle": "US 19",
+      "year": 2027,
+      "contestants": 14,
+      "newContestants": 14,
+      "unfinished": true,
+      "episodes": [
+        {
+          "title": "Episode #19.1",
+          "date": "Jan 8, 2027"
+        },
+        {
+          "title": "Episode #19.2",
+          "date": "Jan 15, 2027"
+        },
+        {
+          "title": "Episode #19.3",
+          "date": "Jan 22, 2027"
+        },
+        {
+          "title": "Episode #19.4",
+          "date": "Jan 29, 2027"
+        }
+      ]
     }
   ]
 }

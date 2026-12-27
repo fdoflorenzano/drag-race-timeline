@@ -292,7 +292,6 @@
       "year": 2026,
       "contestants": 12,
       "newContestants": 12,
-      "unfinished": true,
       "episodes": [
         {
           "title": "Heads and Tails",
@@ -331,8 +330,16 @@
           "date": "Nov 22, 2026"
         },
         {
-          "title": "The Reunion - España Season 6",
+          "title": "The Grand Re-Union",
           "date": "Nov 29, 2026"
+        },
+        {
+          "title": "Vanessa Artiles' Black Balls",
+          "date": "Dec 6, 2026"
+        },
+        {
+          "title": "The Final Battle",
+          "date": "Dec 13, 2026"
         }
       ]
     }

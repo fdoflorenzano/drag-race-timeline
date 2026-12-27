@@ -297,7 +297,6 @@
       "year": 2026,
       "contestants": 12,
       "newContestants": 11,
-      "unfinished": true,
       "episodes": [
         {
           "title": "Not Safe for Werk",
@@ -306,6 +305,34 @@
         {
           "title": "Sketch in a Hat",
           "date": "Nov 26, 2026"
+        },
+        {
+          "title": "Judge Carson",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "title": "Ye Olde Reading Battles",
+          "date": "Dec 10, 2026"
+        },
+        {
+          "title": "Back to Basics Ball",
+          "date": "Dec 17, 2026"
+        },
+        {
+          "title": "Slayyyoffs",
+          "date": "Dec 24, 2026"
+        },
+        {
+          "title": "Episode #7.7",
+          "date": "Dec 31, 2026"
+        },
+        {
+          "title": "Episode #7.8",
+          "date": "Jan 7, 2027"
+        },
+        {
+          "title": "Episode #7.9",
+          "date": "Jan 14, 2027"
         }
       ]
     }
